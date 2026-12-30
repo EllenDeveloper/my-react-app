@@ -1,0 +1,27 @@
+.Person {
+  display: grid;
+  gap: 0.5rem;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.Person-feld {
+  display: grid;
+  grid-template-columns: 6rem 16rem;
+  align-items: center;
+}
+
+.Person-feld input {
+  font: inherit;
+  padding: 0.25rem 0.5rem;
+}
+
+.Person button {
+  justify-self: start;
+  font: inherit;
+  padding: 0.25rem 1rem;
+}
+
+.Person p {
+  margin: 0;
+}
